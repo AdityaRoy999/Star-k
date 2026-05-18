@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: constellation-backend
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/constellation}
+    username: ${SPRING_DATASOURCE_USERNAME:constellation}
+    password: ${SPRING_DATASOURCE_PASSWORD:constellation}
+  sql:
+    init:
+      mode: always
+      continue-on-error: true
+
+logging:
+  level:
+    org.springframework.jdbc.core: WARN

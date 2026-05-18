@@ -1,0 +1,8 @@
+target/
+*.class
+.idea/
+.vscode/
+.env
+backend/target/
+desktop/target/
+postgres-data/
